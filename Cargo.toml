@@ -31,7 +31,7 @@ clap_complete = "4.1.1"
 config = { version = "0.13.3", default-features = false, features = ["toml"] }
 crossterm = "0.26.1"
 ctrlc = "3.4.0"
-dirs = "5.0"
+dirs = "6.0"
 errno = "0.3.1"
 filesize = "0.2.0"
 ignore = "0.4.2"
